@@ -1,9 +1,13 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 29/11/2026 08:20
+// Atualizado em: 29/11/2026 08:40
 window.LINKS_DATA = {
-  "updated_at": "29/11/2026 08:20",
+  "updated_at": "29/11/2026 08:40",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2c140d",
+        "text": "Giro d italia - ciclismo - Fortaleza - 29/11/2026"
+    },
     {
         "href": "https://fotopix.com.br/album/2a63d4",
         "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 29/11/2026"
