@@ -11,14 +11,17 @@
   </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3" />
-  <meta name="theme-color" content="#04a89d" />
-  <title>Fotopix — Fotografia Esportiva</title>
-  <meta name="description" content="Fotopix — Fotografia Esportiva em Fortaleza. Encontre suas fotos aqui." />
-  <meta property="og:title" content="Fotopix — Fotografia Esportiva" />
+  <meta name="theme-color" content="#0C1F1D" />
+  <title>FotoPix — Fotos Esportivas</title>
+  <meta name="claude:search" content="Página de links da bio da FotoPix, no estilo linktree. Mostra um botão grande para achar a foto, os últimos álbuns de treinos e provas com foto, data e local, uma prova em destaque e links fixos para a comunidade, locais e horários, equipe e contato. Visual escuro com verde-azulado e tipografia condensada." />
+  <meta name="description" content="FotoPix — Fotos esportivas em Fortaleza. Ache sua foto do treino ou da prova." />
+  <meta property="og:title" content="FotoPix — Fotos Esportivas" />
+  <meta property="og:description" content="Ache sua foto do treino ou da prova. Beira Mar, Sabiaguaba, Iguatemi e Eusébio." />
   <meta property="og:image" content="https://d2hk32cswy6zx7.cloudfront.net/fotografos/v2_0209fcb8-2704-4e84-96d2-c66adaf2e85a.jpg" />
+  <link rel="icon" href="img/fotopix-logo-fundo-escuro.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet" />
   <script src="links-data.js" onerror="loadRemote()"></script>
   <script>
     function loadRemote() {
@@ -30,418 +33,312 @@
   </script>
   <style>
     :root {
-      --bg:        #070b0e;
-      --surface:   rgba(255,255,255,0.045);
-      --surface-2: rgba(255,255,255,0.07);
-      --border:    rgba(255,255,255,0.09);
-      --text:      #f2fbfa;
-      --muted:     #8aa19e;
+      --bg: #0C1F1D; --card: #14302C; --card-2: #1A3B36;
+      --teal: #00A99D; --teal-lite: #5FD4C8;
+      --text: #EAF2F0; --muted: #9DB5B1; --line: #1E3D38;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { -webkit-text-size-adjust: 100%; }
+    body { background: var(--bg); color: var(--text); font-family: 'Barlow', system-ui, sans-serif; font-size: 16px; line-height: 1.45; min-height: 100vh; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 460px; margin: 0 auto; padding: 28px 18px 32px; }
+    .cond { font-family: 'Barlow Condensed', sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+    .icon { width: 20px; height: 20px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
-      --brand:      #04a89d;
-      --brand-lite: #2be3d1;
-      --brand-dark: #027368;
-      --brand-dim:  rgba(4,168,157,0.16);
-      --brand-glow: rgba(4,168,157,0.45);
-    }
+    header { text-align: center; margin-bottom: 22px; }
+    header img { height: 104px; width: auto; display: block; margin: 0 auto 12px; }
+    header p { color: var(--muted); font-size: 15px; }
+    .social { display: flex; justify-content: center; gap: 10px; margin-top: 14px; }
+    .social a { width: 42px; height: 42px; border-radius: 50%; background: var(--card); display: grid; place-items: center; color: var(--teal-lite); transition: background .15s; }
+    .social a:hover { background: var(--card-2); }
 
-    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
-    html { scroll-behavior: smooth; }
+    .cta { display: flex; align-items: center; justify-content: center; gap: 10px; background: var(--teal); color: var(--bg); border-radius: 14px; padding: 16px; font-size: 24px; font-weight: 800; transition: transform .1s, background .15s; }
+    .cta:hover { background: #12b9ad; } .cta:active { transform: scale(.98); }
+    .cta .icon { width: 24px; height: 24px; stroke-width: 2.4; }
+    .alt { display: block; text-align: center; color: var(--muted); font-size: 14px; margin: 10px 0 26px; }
+    .alt b { color: var(--teal-lite); font-weight: 600; }
 
-    body {
-      font-family: 'Manrope', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      padding: 0 16px 64px;
-      overflow-x: hidden;
-    }
+    .sec-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; }
+    .sec-head h2 { font-size: 24px; font-weight: 800; }
+    .sec-head h2 span { color: var(--teal-lite); }
+    .sec-head small { color: var(--muted); font-size: 12px; }
 
-    body::before, body::after {
-      content: '';
-      position: fixed;
-      border-radius: 50%;
-      filter: blur(90px);
-      pointer-events: none;
-      z-index: 0;
-    }
-    body::before {
-      width: 440px; height: 440px;
-      background: radial-gradient(circle, rgba(4,168,157,0.18), transparent 70%);
-      top: -120px; left: -120px;
-    }
-    body::after {
-      width: 380px; height: 380px;
-      background: radial-gradient(circle, rgba(4,168,157,0.10), transparent 70%);
-      bottom: 80px; right: -100px;
-    }
+    .destaque { display: flex; gap: 14px; align-items: center; border: 1.5px solid var(--teal); border-radius: 14px; padding: 14px 16px; margin-bottom: 26px; }
+    .destaque .dia { text-align: center; min-width: 52px; }
+    .destaque .dia small { display: block; color: var(--muted); font-size: 12px; font-weight: 600; }
+    .destaque .dia strong { display: block; font-size: 40px; line-height: .95; color: var(--teal-lite); font-weight: 800; }
+    .destaque .tag { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .06em; }
+    .destaque .nome { font-size: 21px; font-weight: 700; line-height: 1.1; margin: 2px 0; }
+    .destaque .info { color: var(--muted); font-size: 14px; }
+    .destaque .seta { margin-left: auto; color: var(--teal-lite); }
 
-    .container {
-      position: relative; z-index: 1;
-      width: 100%; max-width: 480px;
-      display: flex; flex-direction: column; align-items: center;
-      padding-top: 48px;
-    }
+    .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .album { background: var(--card); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; transition: transform .12s, background .15s; }
+    .album:hover { filter: brightness(1.12); } .album:active { transform: scale(.98); }
+    .thumb { position: relative; aspect-ratio: 4 / 3; display: grid; place-items: center; }
+    .thumb .circ { height: 66%; margin-top: 6%; aspect-ratio: 1; border-radius: 50%; border: 2px solid; display: grid; place-items: center; }
+    .thumb svg { width: 56%; height: 56%; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .badge { position: absolute; left: 8px; top: 8px; background: var(--bg); color: var(--text); font-size: 12px; font-weight: 600; border-radius: 7px; padding: 3px 7px; letter-spacing: .03em; }
+    .badge.prova { left: auto; right: 8px; background: var(--teal); color: var(--bg); font-weight: 700; }
+    .album .txt { padding: 9px 11px 11px; }
+    .album .lugar { font-size: 18px; font-weight: 700; line-height: 1.1; }
+    .album .sub { font-size: 13px; margin-top: 2px; }
 
-    /* ── HERO ── */
-    .hero {
-      display: flex; flex-direction: column; align-items: center;
-      gap: 14px; margin-bottom: 30px; text-align: center;
-    }
+    .mais { display: none; margin-top: 10px; }
+    .mais.on { display: block; }
+    .row { display: flex; align-items: center; gap: 12px; background: var(--card); border-radius: 12px; padding: 11px 14px; margin-bottom: 8px; }
+    .row:hover { background: var(--card-2); }
+    .row .d { min-width: 46px; color: var(--teal-lite); font-weight: 700; font-size: 17px; }
+    .row .t { font-size: 15px; font-weight: 500; }
+    .row .t small { display: block; color: var(--muted); font-size: 13px; font-weight: 400; }
 
-    .logo-ring { position: relative; width: 96px; height: 96px; }
-    .logo-ring::before {
-      content: '';
-      position: absolute; inset: -3px;
-      border-radius: 50%;
-      background: conic-gradient(from 0deg, var(--brand), var(--brand-lite), var(--brand-dark), var(--brand));
-      animation: spin 10s linear infinite;
-      opacity: 0.9;
-    }
-    .logo-ring img {
-      position: relative; z-index: 1;
-      width: 100%; height: 100%; border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--bg);
-    }
-    @keyframes spin { to { transform: rotate(360deg); } }
+    .btn-mais { width: 100%; margin-top: 10px; background: transparent; border: 1px solid var(--line); color: var(--teal-lite); border-radius: 12px; padding: 12px; font: 600 15px 'Barlow', sans-serif; cursor: pointer; display: flex; justify-content: center; align-items: center; gap: 6px; }
+    .btn-mais:hover { background: var(--card); }
+    .stamp { text-align: center; color: var(--muted); font-size: 12px; margin-top: 10px; }
+    .vazio { background: var(--card); border-radius: 14px; padding: 18px; text-align: center; color: var(--muted); }
 
-    .hero-name {
-      font-size: 1.55rem; font-weight: 800; letter-spacing: -0.02em;
-      background: linear-gradient(135deg, #fff 25%, var(--brand-lite));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
+    .links { margin-top: 28px; }
+    .lk { display: flex; align-items: center; gap: 12px; width: 100%; background: var(--card); border: 0; border-radius: 14px; padding: 14px 16px; margin-bottom: 9px; color: var(--text); font: 500 16px 'Barlow', sans-serif; text-align: left; cursor: pointer; transition: background .15s; }
+    .lk:hover { background: var(--card-2); }
+    .lk > .icon:first-child { color: var(--teal-lite); width: 22px; height: 22px; }
+    .lk .fim { margin-left: auto; color: var(--muted); transition: transform .2s; }
+    .lk[aria-expanded="true"] .fim { transform: rotate(90deg); }
+    .painel { display: none; background: #102825; border-radius: 14px; padding: 6px 14px; margin: -2px 0 10px; }
+    .painel.on { display: block; }
+    .ponto { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); }
+    .ponto:last-child { border-bottom: 0; }
+    .ponto b { display: block; font-family: 'Barlow Condensed', sans-serif; text-transform: uppercase; font-size: 18px; font-weight: 700; }
+    .ponto span { color: var(--muted); font-size: 13px; }
+    .ponto .h { text-align: right; color: var(--teal-lite); font-weight: 600; font-size: 15px; white-space: nowrap; }
+    .ponto .h span { display: block; color: var(--muted); font-weight: 400; }
+    .fot { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--line); }
+    .fot:last-child { border-bottom: 0; }
+    .fot b { font-weight: 600; font-size: 15px; }
+    .fot span { color: var(--teal-lite); font-size: 14px; }
 
-    .hero-bio {
-      font-size: 0.875rem; color: var(--muted); line-height: 1.65;
-      max-width: 300px;
-    }
-
-    /* -- STATS strip -- */
-    .stats { display: flex; gap: 8px; width: 100%; margin-bottom: 22px; }
-    .stat-pill {
-      flex: 1; display: flex; flex-direction: column; align-items: center;
-      padding: 10px 8px; border-radius: 12px;
-      background: var(--surface); border: 1px solid var(--border);
-      gap: 2px;
-    }
-    .stat-num { font-size: 1.1rem; font-weight: 700; color: var(--brand-lite); }
-    .stat-lbl { font-size: 0.66rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; }
-
-    /* -- Section label -- */
-    .fixed-label {
-      width: 100%; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.16em; color: var(--muted); margin-bottom: 10px;
-    }
-
-    /* ── LINKS ── */
-    .links { display: flex; flex-direction: column; gap: 11px; width: 100%; }
-
-    @keyframes cardIn {
-      from { opacity: 0; transform: translateY(14px); }
-      to   { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes pulseCard {
-      0%, 100% { box-shadow: 0 0 0 0 var(--brand-glow), 0 4px 16px rgba(0,0,0,0.28); }
-      50%      { box-shadow: 0 0 0 7px rgba(4,168,157,0), 0 4px 16px rgba(0,0,0,0.28); }
-    }
-
-    .link-card {
-      display: flex; align-items: center; gap: 12px;
-      text-decoration: none; border-radius: 16px;
-      padding: 14px 15px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-      animation: cardIn 0.4s ease both, pulseCard 3.2s ease-in-out infinite;
-      overflow: hidden; position: relative;
-    }
-    .link-card::before {
-      content: '';
-      position: absolute; left: 0; top: 0; bottom: 0; width: 3px;
-      border-radius: 3px 0 0 3px;
-      background: linear-gradient(180deg, var(--brand-lite), var(--brand-dark));
-    }
-    .link-card:hover {
-      transform: translateY(-2px);
-      border-color: rgba(43,227,209,0.35);
-      background: var(--surface-2);
-    }
-
-    .card-icon {
-      width: 42px; height: 42px; flex-shrink: 0; border-radius: 11px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.25rem;
-      background: var(--brand-dim);
-    }
-    .card-body { flex: 1; min-width: 0; }
-    .card-title {
-      font-size: 0.9rem; font-weight: 650; color: var(--text);
-      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
-    }
-    .card-date { font-size: 0.72rem; color: var(--muted); margin-top: 2px; }
-    .card-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
-    .card-arrow { color: rgba(255,255,255,0.22); flex-shrink: 0; }
-
-    .badge-novo {
-      font-size: 0.6rem; font-weight: 800; letter-spacing: 0.08em;
-      text-transform: uppercase; padding: 3px 8px; border-radius: 20px;
-      color: #01201c; background: var(--brand-lite);
-      animation: shinebadge 2.2s ease-in-out infinite;
-      white-space: nowrap;
-    }
-    @keyframes shinebadge {
-      0%,100% { box-shadow: 0 0 0 0 rgba(43,227,209,0); }
-      50%      { box-shadow: 0 0 10px 3px rgba(43,227,209,0.55); }
-    }
-
-    /* Featured (top 5) - maior ênfase visual */
-    .link-card.featured {
-      padding: 18px 17px;
-      background: linear-gradient(135deg, rgba(4,168,157,0.10), rgba(255,255,255,0.045));
-      border-color: rgba(43,227,209,0.28);
-    }
-    .link-card.featured .card-icon {
-      width: 52px; height: 52px; font-size: 1.55rem; border-radius: 14px;
-      background: var(--brand-dim);
-    }
-    .link-card.featured .card-title { font-size: 1.02rem; font-weight: 750; }
-    .link-card.featured .card-date { font-size: 0.76rem; }
-
-    /* ── Divider / separador ── */
-    .divider {
-      width: 100%; display: flex; align-items: center; gap: 12px;
-      margin: 30px 0 16px;
-    }
-    .divider::before, .divider::after {
-      content: ''; flex: 1; height: 1px;
-      background: linear-gradient(90deg, transparent, var(--border), transparent);
-    }
-    .divider span {
-      font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.16em; color: var(--brand-lite); white-space: nowrap;
-    }
-
-    .section-head {
-      display: flex; align-items: center; justify-content: space-between;
-      width: 100%; margin-bottom: 14px;
-    }
-    .section-meta { display: flex; align-items: center; gap: 8px; }
-    .updated-tag {
-      font-size: 0.65rem; color: rgba(138,161,158,0.75);
-      background: var(--surface); border: 1px solid var(--border);
-      padding: 3px 8px; border-radius: 20px;
-    }
-    .btn-refresh {
-      display: flex; align-items: center; gap: 4px;
-      background: var(--surface); border: 1px solid var(--border);
-      color: var(--muted); font-size: 0.72rem; font-weight: 600;
-      padding: 5px 10px; border-radius: 20px; cursor: pointer;
-      transition: border-color 0.2s, color 0.2s; font-family: inherit;
-    }
-    .btn-refresh:hover { border-color: var(--brand); color: var(--brand-lite); }
-    .btn-refresh:disabled { opacity: 0.4; cursor: default; }
-    @keyframes rotate { to { transform: rotate(360deg); } }
-    .spinning .ri { display: inline-block; animation: rotate 0.6s linear infinite; }
-
-    /* ── Footer ── */
-    .footer { margin-top: 38px; display: flex; flex-direction: column; align-items: center; gap: 16px; }
-    .social-links { display: flex; gap: 16px; }
-    .social-btn {
-      display: flex; align-items: center; justify-content: center;
-      width: 40px; height: 40px; border-radius: 50%;
-      background: var(--surface); border: 1px solid var(--border);
-      color: var(--muted); text-decoration: none;
-      transition: border-color 0.2s, color 0.2s;
-    }
-    .social-btn:hover { border-color: var(--brand); color: var(--brand-lite); }
-    .footer-brand { font-size: 0.7rem; color: rgba(138,161,158,0.55); display: flex; align-items: center; gap: 5px; }
-    .footer-brand a { color: rgba(43,227,209,0.7); text-decoration: none; }
-    .footer-brand a:hover { color: var(--brand-lite); }
+    footer { border-top: 1px solid var(--line); margin-top: 22px; padding-top: 16px; text-align: center; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--teal-lite); }
   </style>
 </head>
 <body>
-<div class="container">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-insta" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-wpp" viewBox="0 0 24 24"><path d="M4 20l1.3-3.9A8 8 0 1 1 8.4 19z"/><path d="M9.2 9.4c0 2.8 2.6 5.4 5.4 5.4l1-1.2-1.6-.9-.9.8c-1-.4-2-1.4-2.4-2.4l.8-.9-.9-1.6z"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.4 2.4 3.4 5.3 3.4 8.5s-1 6.1-3.4 8.5c-2.4-2.4-3.4-5.3-3.4-8.5s1-6.1 3.4-8.5z"/></symbol>
+  <symbol id="i-busca" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L20 20"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11A6.5 6.5 0 0 1 18.5 10c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.4"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7h2l1.5-2h6l1.5 2h2A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="12.5" r="3.5"/></symbol>
+  <symbol id="i-msg" viewBox="0 0 24 24"><path d="M4 18.5V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8z"/><path d="M8 10h8M8 13h5"/></symbol>
+  <symbol id="i-dir" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-baixo" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+</svg>
 
-  <!-- Hero -->
-  <div class="hero">
-    <div class="logo-ring">
-      <img src="https://d2hk32cswy6zx7.cloudfront.net/fotografos/v2_62873ec3-a5f3-4141-afde-af6d72fc205d.jpg" alt="FotoPix" />
+<div class="wrap">
+  <header>
+    <img src="img/fotopix-logo-fundo-escuro.png" alt="FotoPix — Fotos Esportivas" />
+    <p>Fotos esportivas · Fortaleza-CE</p>
+    <nav class="social" aria-label="Redes">
+      <a href="https://www.instagram.com/fotopixce/" aria-label="Instagram @fotopixce" data-ev="instagram"><svg class="icon"><use href="#i-insta"/></svg></a>
+      <a href="https://chat.whatsapp.com/DKN5T3EguFgIU9tonK9Pxn" aria-label="Comunidade no WhatsApp" data-ev="whatsapp_icone"><svg class="icon"><use href="#i-wpp"/></svg></a>
+      <a href="https://fotopix.com.br/" aria-label="Site fotopix.com.br" data-ev="site_icone"><svg class="icon"><use href="#i-web"/></svg></a>
+    </nav>
+  </header>
+
+  <a class="cta cond" href="https://fotopix.com.br/" data-ev="ache_sua_foto"><svg class="icon"><use href="#i-busca"/></svg>Ache sua foto</a>
+  <a class="alt" href="https://fotopix.fotto.com.br" data-ev="fotto">ou procure também na <b>Fotto</b></a>
+
+  <div id="destaque"></div>
+
+  <section>
+    <div class="sec-head">
+      <h2 class="cond">Últimos <span>álbuns</span></h2>
+      <small id="qtd"></small>
     </div>
-    <h1 class="hero-name">FotoPix</h1>
-    <p class="hero-bio">Fotografia Esportiva em Fortaleza 📍<br>Aqui tratamos com qualidade, sonhos!<br>Suas fotos você encontra aqui 👇</p>
-  </div>
+    <div class="grid" id="grid"></div>
+    <div class="mais" id="mais"></div>
+    <button class="btn-mais" id="btnMais" type="button">Ver mais álbuns <svg class="icon"><use href="#i-baixo"/></svg></button>
+    <p class="stamp" id="stamp"></p>
+  </section>
 
-  <!-- Stats -->
-  <div class="stats" id="statsStrip" style="display:none">
-    <div class="stat-pill">
-      <span class="stat-num" id="statAlbuns">—</span>
-      <span class="stat-lbl">Álbuns</span>
+  <section class="links">
+    <div class="sec-head"><h2 class="cond">Links</h2></div>
+
+    <a class="lk" href="https://chat.whatsapp.com/DKN5T3EguFgIU9tonK9Pxn" data-ev="comunidade_whatsapp">
+      <svg class="icon"><use href="#i-wpp"/></svg>Comunidade no WhatsApp<svg class="icon fim"><use href="#i-dir"/></svg></a>
+
+    <button class="lk" type="button" aria-expanded="false" aria-controls="p-locais" data-ev="locais_horarios">
+      <svg class="icon"><use href="#i-pin"/></svg>Locais e horários<svg class="icon fim"><use href="#i-dir"/></svg></button>
+    <div class="painel" id="p-locais">
+      <div class="ponto"><div><b>Beira Mar · manhã</b><span>Corrida · Fortaleza</span></div><div class="h">5h às 7h<span>todos os dias</span></div></div>
+      <div class="ponto"><div><b>Beira Mar · tarde e noite</b><span>Corrida · Fortaleza</span></div><div class="h">a partir das 17h<span>todos os dias</span></div></div>
+      <div class="ponto"><div><b>Iguatemi · manhã</b><span>Corrida · Shopping Iguatemi Bosque</span></div><div class="h">5h15 às 7h<span>seg a sáb</span></div></div>
+      <div class="ponto"><div><b>Sabiaguaba</b><span>Ciclismo · CE-010</span></div><div class="h">5h às 7h<span>ter e qui</span></div></div>
     </div>
-    <div class="stat-pill">
-      <span class="stat-num" id="statMeses">6</span>
-      <span class="stat-lbl">Meses</span>
+
+    <button class="lk" type="button" aria-expanded="false" aria-controls="p-equipe" data-ev="equipe">
+      <svg class="icon"><use href="#i-cam"/></svg>Conheça a equipe<svg class="icon fim"><use href="#i-dir"/></svg></button>
+    <div class="painel" id="p-equipe"></div>
+
+    <button class="lk" type="button" aria-expanded="false" aria-controls="p-contato" data-ev="fale_conosco">
+      <svg class="icon"><use href="#i-msg"/></svg>Fale com a gente<svg class="icon fim"><use href="#i-dir"/></svg></button>
+    <div class="painel" id="p-contato">
+      <a class="fot" href="https://wa.me/5585991679109" data-ev="contato_whatsapp"><b><svg class="icon" style="vertical-align:-4px;margin-right:8px;color:#5FD4C8"><use href="#i-wpp"/></svg>WhatsApp</b><span>(85) 99167-9109</span></a>
+      <a class="fot" href="https://ig.me/m/fotopixce" data-ev="contato_direct"><b><svg class="icon" style="vertical-align:-4px;margin-right:8px;color:#5FD4C8"><use href="#i-insta"/></svg>Direct no Instagram</b><span>@fotopixce</span></a>
     </div>
-    <div class="stat-pill">
-      <span class="stat-num" id="statUpdate">—</span>
-      <span class="stat-lbl">Atualizado</span>
-    </div>
-  </div>
+  </section>
 
-  <!-- Links fixos -->
-  <div class="fixed-label">Links fixos</div>
-  <div class="links" style="margin-bottom:8px;">
-    <a class="link-card" href="https://www.instagram.com/fotopixce/" target="_blank" rel="noopener">
-      <div class="card-icon">📸</div>
-      <div class="card-body"><div class="card-title">Link das fotos via instagram</div></div>
-      <div class="card-right"></div>
-    </a>
-    <a class="link-card" href="https://chat.whatsapp.com/DKN5T3EguFgIU9tonK9Pxn" target="_blank" rel="noopener">
-      <div class="card-icon">💬</div>
-      <div class="card-body"><div class="card-title">Link das fotos via whatsapp</div></div>
-      <div class="card-right"></div>
-    </a>
-    <a class="link-card" href="https://fotopix.com.br/" target="_blank" rel="noopener">
-      <div class="card-icon">📷</div>
-      <div class="card-body"><div class="card-title">Fotos via plataforma banlek</div></div>
-      <div class="card-right"></div>
-    </a>
-    <a class="link-card" href="https://fotopix.fotto.com.br" target="_blank" rel="noopener">
-      <div class="card-icon">🖼️</div>
-      <div class="card-body"><div class="card-title">Fotos via plataforma Fotto</div></div>
-      <div class="card-right"></div>
-    </a>
-  </div>
-
-  <!-- Separador -->
-  <div class="divider"><span>Álbuns recentes</span></div>
-
-  <div class="section-head">
-    <span class="updated-tag" id="updatedAt"></span>
-    <button class="btn-refresh" id="btnRefresh" onclick="hardRefresh()">
-      <span class="ri">↺</span> Atualizar
-    </button>
-  </div>
-
-  <!-- Cards dinâmicos -->
-  <div class="links" id="linksContainer"></div>
-
-  <!-- Footer -->
-  <div class="footer">
-    <div class="social-links">
-      <a class="social-btn" href="https://www.instagram.com/fotopixce/" target="_blank" rel="noopener" aria-label="Instagram">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-      </a>
-      <a class="social-btn" href="https://fotopix.com.br" target="_blank" rel="noopener" aria-label="FotoPix">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-      </a>
-    </div>
-    <p class="footer-brand">fotos em <a href="https://fotopix.com.br" target="_blank" rel="noopener">fotopix.com.br</a></p>
-  </div>
-
+  <footer>
+    <a href="https://www.instagram.com/fotopixce/">@fotopixce</a> · <a href="https://fotopix.com.br/">fotopix.com.br</a>
+  </footer>
 </div>
 
 <script>
-  const CHEVRON = `<svg class="card-arrow" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>`;
+// Provas em destaque: aparecem até 10 dias antes e somem depois da data.
+// Depois da prova, o álbum dela aparece sozinho em "Fotos da prova no ar" por 7 dias.
+var PROVAS = [
+  { nome: 'Desafio do Sol Poente', data: '2026-12-19', info: 'Beira Mar · em frente ao Náutico · largada 4h' }
+];
 
-  // Injeta o chevron nos links fixos (evita duplicar markup acima)
-  document.querySelectorAll('.links .link-card .card-right').forEach(el => { if (!el.innerHTML) el.innerHTML = CHEVRON; });
+var EQUIPE = [
+  ['Nicola Braga', 'nicolabragafoto'], ['Luiz Vilkler', 'vilkler'], ['Felipe Fontenele', 'felipe.mid1a'],
+  ['Matheus Underground', 'underground_of_street'], ['Claudemilson Silva', 'claudemilson.silva'],
+  ['Maria Clara', 'mariaclaracfotos'], ['João Paulo Moliterni', 'joaopaulomoliternifoto'],
+  ['Weverton Campina', 'campinafoto'], ['Rogério Cruz', 'rogerio_fotografia'], ['Diego Negruni', 'negruniimagens']
+];
 
-  function getIcon(title) {
-    const t = title.toLowerCase();
-    if (t.includes('sabiaguaba')) return '🚴';
-    if (t.includes('beira mar')) return '🏃';
-    if (t.includes('ciclismo')) return '🚴';
-    if (/corrida|track|maratona|run|circuito|hexa/.test(t)) return '🏃';
-    return '📸';
+var DIAS = ['DOM', 'SEG', 'TER', 'QUA', 'QUI', 'SEX', 'SÁB'];
+var MESES = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET', 'OUT', 'NOV', 'DEZ'];
+
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]; }); }
+
+function hojeFortaleza() {
+  var p = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Fortaleza', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+  return new Date(p + 'T00:00:00');
+}
+
+function parseAlbum(l) {
+  var m = l.text.match(/(\d{2})\/{1,2}(\d{2})\/(\d{4})/);
+  if (!m) return null;
+  var data = new Date(m[3] + '-' + m[2] + '-' + m[1] + 'T00:00:00');
+  var t = l.text.slice(0, m.index).replace(/[\s\-–]+$/, '').replace(/Ibiratemi/gi, 'Iguatemi');
+  var a = { href: l.href, data: data, dd: m[1] + '/' + m[2], prova: false };
+  var tr = t.match(/^Treino\s+(.+?)\s+(Corrida|Ciclismo)\s*(.*?)\s*-\s*[^-]+$/i) || t.match(/^Treino\s+(.+?)\s+(Corrida|Ciclismo)\s*(.*)$/i);
+  if (tr) {
+    a.lugar = tr[1].trim();
+    var extra = tr[3].replace(/Tarde\s*\|\s*Noite/i, 'tarde e noite').replace(/^Manh[ãa]$/i, 'manhã').replace(/CE\s?010/i, 'CE-010').trim();
+    a.sub = tr[2].charAt(0).toUpperCase() + tr[2].slice(1).toLowerCase() + (extra ? ' · ' + extra : '');
+  } else {
+    var partes = t.split(/\s+-\s+/);
+    a.lugar = partes[0];
+    a.sub = 'Prova' + (partes[1] && !/fortaleza|eus[ée]bio/i.test(partes[1]) ? ' · ' + partes[1] : '');
+    a.prova = true;
   }
+  return a;
+}
 
-  function extractDate(text) {
-    const m = text.match(/(\d{2})[\/]{1,2}(\d{2})[\/]{1,2}(\d{4})/);
-    return m ? `${m[1]}/${m[2]}/${m[3]}` : '';
+// Mesmas artes das capas de destaque do Instagram: cor de cada local + ícone.
+var WAVE = 'M3 18.5 c1.5 -1.2 3 -1.2 4.5 0 s3 1.2 4.5 0 s3 -1.2 4.5 0 s3 1.2 4.5 0';
+var TEMAS = {
+  bmManha: { bg: '#0A1A2B', card: '#12293F', acc: '#5AAEE0', lite: '#A6D5F2',
+    d: ['M3 14 H21', 'M7 14 a5 5 0 0 1 10 0', 'M12 7.4 L12 5.4', 'M7.33 9.33 L5.92 7.92', 'M16.67 9.33 L18.08 7.92', 'M5.62 12.29 L3.69 11.77', 'M18.38 12.29 L20.31 11.77', WAVE] },
+  bmNoite: { bg: '#1A1030', card: '#2A1C47', acc: '#A88BE8', lite: '#D2C3F6',
+    d: ['M13.5 3.5 a6.2 6.2 0 1 0 6 8.2 a4.8 4.8 0 0 1 -6 -8.2 z', 'M5.5 3.5 v3 M4 5 h3', 'M19 3 v2 M18 4 h2', WAVE] },
+  sabiaguaba: { bg: '#26160B', card: '#3D2614', acc: '#F0914A', lite: '#F6BC86',
+    d: ['M2.5 16 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0', 'M14.5 16 a3.5 3.5 0 1 0 7 0 a3.5 3.5 0 1 0 -7 0', 'M6 16 H12 L9.5 9.5 H15.5 L12 16 M6 16 L9.5 9.5 M15.5 9.5 L18 16', 'M8 8.5 h3', 'M15.5 9.5 L14.8 6.8 h2.4'] },
+  iguatemi: { bg: '#0C1F1D', card: '#14302C', acc: '#00A99D', lite: '#5FD4C8',
+    d: ['M3.5 20.5 H20.5', 'M5.5 20.5 V8 L12 5 V20.5', 'M12 20.5 V10.5 H18.5 V20.5', 'M8 10 h1.5 M8 13 h1.5 M8 16 h1.5', 'M14.5 13.5 h2 M14.5 16.5 h2'] },
+  eusebio: { bg: '#2A1424', card: '#3F1F36', acc: '#E58BB5', lite: '#F4C2DA',
+    d: ['M12 13 C8.2 13 7.4 9.6 7.4 5.4 L9.8 7.3 L12 4.2 L14.2 7.3 L16.6 5.4 C16.6 9.6 15.8 13 12 13 Z', 'M12 13 V21', 'M12 18.2 c2.6 0 4.2 -1.4 4.6 -3.6 c-2.6 0 -4.2 1.4 -4.6 3.6 z', 'M12 19.6 c-2.2 0 -3.6 -1.2 -4 -3 c2.2 0 3.6 1.2 4 3 z'] },
+  alpha: { bg: '#0D0D0D', card: '#1F1A16', acc: '#F28C28', lite: '#FFB877',
+    d: ['M18.5 6.5 C16.5 13.5 13.8 17.5 9.8 17.5 C6.6 17.5 4.8 15 4.8 12 C4.8 9 6.8 6.5 9.8 6.5 C13.8 6.5 16.4 11 19.2 17.5'] },
+  provas: { bg: '#211B0B', card: '#352C14', acc: '#D9AE3A', lite: '#F0D27A',
+    d: ['M7 2.8 L10.6 9.6 M17 2.8 L13.4 9.6 M7 2.8 H10 L12 6.6 L14 2.8 H17', 'M7 15 a5 5 0 1 0 10 0 a5 5 0 1 0 -10 0', 'M12 12.6 L12.65 14.31 L14.47 14.4 L13.05 15.54 L13.53 17.3 L12 16.3 L10.47 17.3 L10.95 15.54 L9.53 14.4 L11.35 14.31 Z'] }
+};
+
+function tema(a) {
+  if (a.prova) return TEMAS.provas;
+  var t = a.lugar + ' ' + a.sub;
+  if (/Beira Mar/i.test(t) && /tarde|noite/i.test(t)) return TEMAS.bmNoite;
+  if (/Beira Mar/i.test(t)) return TEMAS.bmManha;
+  if (/Sabiaguaba/i.test(t)) return TEMAS.sabiaguaba;
+  if (/Iguatemi/i.test(t)) return TEMAS.iguatemi;
+  if (/Jardins|Monet/i.test(t)) return TEMAS.eusebio;
+  if (/Alpha/i.test(t)) return TEMAS.alpha;
+  return TEMAS.iguatemi;
+}
+
+function cardAlbum(a) {
+  var t = tema(a);
+  var icone = '<svg viewBox="0 0 24 24" style="stroke:' + t.lite + '" aria-hidden="true">' + t.d.map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</svg>';
+  return '<a class="album" href="' + esc(a.href) + '" data-ev="album" style="background:' + t.card + '">' +
+    '<div class="thumb" style="background:' + t.bg + '"><div class="circ" style="background:' + t.card + ';border-color:' + t.acc + '">' + icone + '</div>' +
+    '<span class="badge" style="background:' + t.acc + ';color:' + t.bg + '">' + DIAS[a.data.getDay()] + ' ' + a.dd + '</span></div>' +
+    '<div class="txt"><div class="lugar cond">' + esc(a.lugar) + '</div><div class="sub" style="color:' + t.lite + '">' + esc(a.sub) + '</div></div></a>';
+}
+
+function rowAlbum(a) {
+  return '<a class="row" href="' + esc(a.href) + '" data-ev="album_lista"><span class="d cond">' + a.dd + '</span>' +
+    '<span class="t">' + esc(a.lugar) + '<small>' + esc(a.sub) + '</small></span></a>';
+}
+
+function renderDestaque(albuns) {
+  var hoje = hojeFortaleza(), box = document.getElementById('destaque'), html = '';
+  var prox = PROVAS.map(function (p) { return Object.assign({ d: new Date(p.data + 'T00:00:00') }, p); })
+    .filter(function (p) { var dias = (p.d - hoje) / 864e5; return dias >= 0 && dias <= 10; })
+    .sort(function (a, b) { return a.d - b.d; })[0];
+  if (prox) {
+    var dias = Math.round((prox.d - hoje) / 864e5);
+    var quando = dias === 0 ? 'É HOJE!' : dias === 1 ? 'É AMANHÃ' : 'FALTAM ' + dias + ' DIAS';
+    html = '<div class="destaque"><div class="dia cond"><small>' + DIAS[prox.d.getDay()] + '</small><strong>' + prox.d.getDate() + '</strong><small>' + MESES[prox.d.getMonth()] + '</small></div>' +
+      '<div><div class="tag">PROVA EM DESTAQUE · ' + quando + '</div><div class="nome cond">' + esc(prox.nome) + '</div><div class="info">' + esc(prox.info) + '</div></div></div>';
+  } else {
+    var ult = albuns.filter(function (a) { return a.prova && (hoje - a.data) / 864e5 <= 7; })[0];
+    if (ult) html = '<a class="destaque" href="' + esc(ult.href) + '" data-ev="prova_destaque"><div class="dia cond"><small>' + DIAS[ult.data.getDay()] + '</small><strong>' + ult.data.getDate() + '</strong><small>' + MESES[ult.data.getMonth()] + '</small></div>' +
+      '<div><div class="tag">FOTOS DA PROVA NO AR</div><div class="nome cond">' + esc(ult.lugar) + '</div><div class="info">Toque e ache sua foto</div></div><svg class="icon seta"><use href="#i-dir"/></svg></a>';
   }
+  box.innerHTML = html;
+}
 
-  function stripDate(text) {
-    return text.replace(/\s*[-–]\s*\d{2}[\/]{1,2}\d{2}[\/]{1,2}\d{4}/, '').replace(/\s*-\s*$/, '').trim();
-  }
+function render() {
+  var data = window.LINKS_DATA;
+  var grid = document.getElementById('grid');
+  if (!data || !data.links) { grid.outerHTML = '<div class="vazio">Os álbuns estão carregando. Se não aparecerem, <a href="https://fotopix.com.br/" style="color:#5FD4C8">abra o site</a>.</div>'; return; }
+  var hoje = hojeFortaleza();
+  var albuns = data.links.map(parseAlbum).filter(function (a) { return a && a.data <= hoje; })
+    .map(function (a, i) { a.i = i; return a; })
+    .sort(function (a, b) { return (b.data - a.data) || (a.i - b.i); });
+  grid.innerHTML = albuns.slice(0, 6).map(cardAlbum).join('');
+  var resto = albuns.slice(6, 24);
+  var mais = document.getElementById('mais'), btn = document.getElementById('btnMais');
+  mais.innerHTML = resto.map(rowAlbum).join('') +
+    '<a class="row" href="https://fotopix.com.br/" data-ev="todos_albuns"><span class="t" style="color:#5FD4C8">Ver todos no fotopix.com.br</span><svg class="icon" style="margin-left:auto;color:#5FD4C8"><use href="#i-dir"/></svg></a>';
+  if (!resto.length) btn.style.display = 'none';
+  btn.onclick = function () {
+    var on = mais.classList.toggle('on');
+    btn.innerHTML = (on ? 'Mostrar menos' : 'Ver mais álbuns') + ' <svg class="icon" style="transform:rotate(' + (on ? 180 : 0) + 'deg)"><use href="#i-baixo"/></svg>';
+  };
+  if (data.updated_at) document.getElementById('stamp').textContent = 'Atualizado em ' + data.updated_at.replace(/\/\d{4}/, '');
+  renderDestaque(albuns);
+}
 
-  function render() {
-    const container = document.getElementById('linksContainer');
-    if (!window.LINKS_DATA || !window.LINKS_DATA.links || !window.LINKS_DATA.links.length) {
-      container.innerHTML = `<div style="text-align:center;padding:40px 16px;color:var(--muted);font-size:0.875rem;">
-        <div style="font-size:2rem;margin-bottom:12px;">📂</div>
-        Nenhum álbum carregado ainda.</div>`;
-      return;
-    }
+document.getElementById('p-equipe').innerHTML = EQUIPE.map(function (f) {
+  return '<a class="fot" href="https://www.instagram.com/' + f[1] + '/" data-ev="fotografo"><b>' + f[0] + '</b><span>@' + f[1] + '</span></a>';
+}).join('');
 
-    const data = window.LINKS_DATA;
-    const links = data.links;
+document.querySelectorAll('button.lk').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var p = document.getElementById(b.getAttribute('aria-controls'));
+    var on = p.classList.toggle('on');
+    b.setAttribute('aria-expanded', on);
+  });
+});
 
-    if (data.updated_at) {
-      document.getElementById('updatedAt').textContent = 'Atualizado ' + data.updated_at;
-      const timePart = data.updated_at.split(' ')[1] || data.updated_at;
-      document.getElementById('statUpdate').textContent = timePart;
-    }
+document.addEventListener('click', function (e) {
+  var el = e.target.closest('[data-ev]');
+  if (el && typeof gtag === 'function') gtag('event', 'clique_link', { link_nome: el.getAttribute('data-ev'), link_url: el.getAttribute('href') || '' });
+});
 
-    document.getElementById('statAlbuns').textContent = links.length;
-    document.getElementById('statsStrip').style.display = 'flex';
-
-    // Ultimos 15 albuns (assume ordem cronologica decrescente na fonte)
-    const last15 = links.slice(0, 15);
-
-    container.innerHTML = last15.map(({ href, text }, i) => {
-      const icon    = getIcon(text);
-      const date    = extractDate(text);
-      const title   = stripDate(text);
-      const isNew   = i < 5;
-      const delay   = Math.min(i * 0.05, 1);
-      return `
-        <a class="link-card ${isNew ? 'featured' : ''}" href="${href}" target="_blank" rel="noopener" style="animation-delay:${delay}s, ${(i % 6) * 0.4}s">
-          <div class="card-icon">${icon}</div>
-          <div class="card-body">
-            <div class="card-title">${title}</div>
-            ${date ? `<div class="card-date">${date}</div>` : ''}
-          </div>
-          <div class="card-right">
-            ${isNew ? '<span class="badge-novo">novo</span>' : ''}
-            ${CHEVRON}
-          </div>
-        </a>`;
-    }).join('');
-  }
-
-  async function hardRefresh() {
-    const btn = document.getElementById('btnRefresh');
-    btn.disabled = true;
-    btn.classList.add('spinning');
-    try {
-      if ('caches' in window) {
-        const keys = await caches.keys().catch(() => []);
-        await Promise.all(keys.map(k => caches.delete(k)));
-      }
-    } catch (_) {}
-    const url = new URL(location.href);
-    url.searchParams.set('v', Date.now());
-    location.replace(url.toString());
-  }
-
-  // Auto-atualizacao silenciosa a cada 3 minutos (sem reload de pagina)
-  async function pollUpdates() {
-    try {
-      const res = await fetch('links-data.js?v=' + Date.now(), { cache: 'no-store' });
-      const text = await res.text();
-      const m = text.match(/window\.LINKS_DATA\s*=\s*(\{[\s\S]*\})\s*;/);
-      if (m) {
-        window.LINKS_DATA = JSON.parse(m[1]);
-        render();
-      }
-    } catch (e) { /* silencioso */ }
-  }
-  setInterval(pollUpdates, 3 * 60 * 1000);
-
-  if (window.LINKS_DATA) render();
+render();
 </script>
 </body>
 </html>
