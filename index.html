@@ -77,6 +77,7 @@
     .album:hover { filter: brightness(1.12); } .album:active { transform: scale(.98); }
     .thumb { position: relative; aspect-ratio: 4 / 3; display: grid; place-items: center; }
     .thumb .circ { height: 66%; margin-top: 6%; aspect-ratio: 1; border-radius: 50%; border: 2px solid; display: grid; place-items: center; }
+    .thumb .capa { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
     .thumb svg { width: 56%; height: 56%; fill: none; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
     .badge { position: absolute; left: 8px; top: 8px; background: var(--bg); color: var(--text); font-size: 12px; font-weight: 600; border-radius: 7px; padding: 3px 7px; letter-spacing: .03em; }
     .badge.prova { left: auto; right: 8px; background: var(--teal); color: var(--bg); font-weight: 700; }
@@ -221,7 +222,7 @@ function parseAlbum(l) {
   if (!m) return null;
   var data = new Date(m[3] + '-' + m[2] + '-' + m[1] + 'T00:00:00');
   var t = l.text.slice(0, m.index).replace(/[\s\-–]+$/, '').replace(/Ibiratemi/gi, 'Iguatemi');
-  var a = { href: l.href, data: data, dd: m[1] + '/' + m[2], prova: false };
+  var a = { href: l.href, img: /^https:\/\//.test(l.img || '') ? l.img : '', data: data, dd: m[1] + '/' + m[2], prova: false };
   var tr = t.match(/^Treino\s+(.+?)\s+(Corrida|Ciclismo)\s*(.*?)\s*-\s*[^-]+$/i) || t.match(/^Treino\s+(.+?)\s+(Corrida|Ciclismo)\s*(.*)$/i);
   if (tr) {
     a.lugar = tr[1].trim();
@@ -236,7 +237,8 @@ function parseAlbum(l) {
   return a;
 }
 
-// Mesmas artes das capas de destaque do Instagram: cor de cada local + ícone.
+// Miniatura: a capa do álbum (og:image da página do álbum, guardada pelo robô em links-data.js).
+// Sem capa, ou se ela não carregar, entra a arte do destaque do Instagram: cor de cada local + ícone.
 var WAVE = 'M3 18.5 c1.5 -1.2 3 -1.2 4.5 0 s3 1.2 4.5 0 s3 -1.2 4.5 0 s3 1.2 4.5 0';
 var TEMAS = {
   bmManha: { bg: '#0A1A2B', card: '#12293F', acc: '#5AAEE0', lite: '#A6D5F2',
@@ -272,6 +274,7 @@ function cardAlbum(a) {
   var icone = '<svg viewBox="0 0 24 24" style="stroke:' + t.lite + '" aria-hidden="true">' + t.d.map(function (d) { return '<path d="' + d + '"/>'; }).join('') + '</svg>';
   return '<a class="album" href="' + esc(a.href) + '" data-ev="album" style="background:' + t.card + '">' +
     '<div class="thumb" style="background:' + t.bg + '"><div class="circ" style="background:' + t.card + ';border-color:' + t.acc + '">' + icone + '</div>' +
+    (a.img ? '<img class="capa" src="' + esc(a.img) + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />' : '') +
     '<span class="badge" style="background:' + t.acc + ';color:' + t.bg + '">' + DIAS[a.data.getDay()] + ' ' + a.dd + '</span></div>' +
     '<div class="txt"><div class="lugar cond">' + esc(a.lugar) + '</div><div class="sub" style="color:' + t.lite + '">' + esc(a.sub) + '</div></div></a>';
 }

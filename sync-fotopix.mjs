@@ -158,7 +158,8 @@ if (MODE === 'linktree') {
     const cut = t.match(/^(.*?\d{2}\/{1,2}\d{2}\/\d{4})/);
     return cut ? cut[1] : t;
   };
-  const fotopixTitle = async href => {
+  // Lê a página do álbum: título + capa (og:image).
+  const fotopixPage = async href => {
     const r = await get(href);
     const buf = await r.arrayBuffer();
     const cs = (r.headers.get('content-type') || '').match(/charset=([^\s;]+)/i)?.[1] || 'utf-8';
@@ -167,16 +168,21 @@ if (MODE === 'linktree') {
     const title = tidy(decodeEntities(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] || '').replace(/\s+/g, ' ')
       .split(/\s+\|\s+/)[0]);
     const h1 = decodeEntities(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] || '').replace(/<[^>]+>/g, '').trim();
-    return title || h1 || href;
+    const og = html.match(/<meta[^>]+property=["']og:image["'][^>]*>/i)?.[0]?.match(/content=["']([^"']+)["']/i)?.[1];
+    const img = og && /^https:\/\//.test(og) && !/\/fotografos\//.test(og) ? decodeEntities(og) : '';
+    return { title: title || h1 || href, img };
   };
+  const fotopixTitle = async href => (await fotopixPage(href)).title;
   const existing = parseLinks(fs.readFileSync('links-data.js', 'utf8'));
   const known = new Set(existing.map(l => l.href));
   const hrefs = (await listHrefs(6)).filter(h => !known.has(h));
   const fresh = [];
   for (const href of hrefs) {
     const apiT = API_TITLES.get(href) && tidy(API_TITLES.get(href));
-    if (apiT) { fresh.push({ href, text: apiT }); continue; }
-    try { fresh.push({ href, text: await fotopixTitle(href) }); } catch { fresh.push({ href, text: href }); }
+    try {
+      const pg = await fotopixPage(href);
+      fresh.push(pg.img ? { href, text: apiT || pg.title, img: pg.img } : { href, text: apiT || pg.title });
+    } catch { fresh.push({ href, text: apiT || href }); }
   }
   // Conserta títulos antigos quebrados (sem data, só o link, ou com &amp;).
   let repaired = 0;
@@ -191,10 +197,23 @@ if (MODE === 'linktree') {
       if (t !== l.href && t !== l.text) { console.log(`Corrigido: ${l.text} -> ${t}`); l.text = t; repaired++; }
     } catch {}
   }
-  if (!fresh.length && !repaired) { console.log('Nenhum álbum novo.'); process.exit(0); }
+  // Capas: busca a capa (og:image) dos 40 álbuns mais recentes que ainda não têm,
+  // e tenta de novo as dos últimos 3 dias (a capa pode ser trocada depois que o álbum sai).
+  let capas = 0;
+  const hojeMs = Date.now();
+  for (const l of existing.slice(0, 40)) {
+    const dm = l.text.match(/(\d{2})\/{1,2}(\d{2})\/(\d{4})/);
+    const recente = dm && (hojeMs - new Date(`${dm[3]}-${dm[2]}-${dm[1]}T12:00:00-03:00`)) < 3 * 864e5;
+    if (l.img && !recente) continue;
+    try {
+      const { img } = await fotopixPage(l.href);
+      if (img && img !== l.img) { l.img = img; capas++; }
+    } catch {}
+  }
+  if (!fresh.length && !repaired && !capas) { console.log('Nenhum álbum novo.'); process.exit(0); }
   const all = [...fresh, ...existing];
   fs.writeFileSync('links-data.js', `// Gerado automaticamente por update_links.py\n// Fonte: https://fotopix.com.br/\n// Atualizado em: ${TS}\nwindow.LINKS_DATA = {\n  "updated_at": "${TS}",\n  "links": ${JSON.stringify(all, null, 4)}\n};`);
-  console.log(`Álbuns novos (+${fresh.length}), títulos corrigidos: ${repaired}\n` + fresh.map(l => '- ' + l.text).join('\n'));
+  console.log(`Álbuns novos (+${fresh.length}), títulos corrigidos: ${repaired}, capas: ${capas}\n` + fresh.map(l => '- ' + l.text).join('\n'));
 } else {
   console.error('Uso: node scripts/sync-fotopix.mjs linktree|nicolabragafoto|fotopix');
   process.exit(2);
