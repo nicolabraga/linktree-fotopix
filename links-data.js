@@ -1,168 +1,208 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 15/12/2026 07:40
+// Atualizado em: 15/12/2026 18:16
 window.LINKS_DATA = {
-  "updated_at": "15/12/2026 07:40",
+  "updated_at": "15/12/2026 18:16",
   "links": [
     {
         "href": "https://fotopix.com.br/album/2c27b8",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 15/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 15/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/fb4e45db25678e13a6d069a9738a3c88/v2_0a2c3846-9552-46dc-b52e-145d3b926f89.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a77",
-        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 15/12/2026"
+        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 15/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/2ddf789cfdd505be02a1eca14631e152/v2_1d7067f2-f6c0-45f6-9b91-80338dfe9a5c.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c29c9",
-        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 15/12/2026"
+        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 15/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/dba9f6c16abd306b31b46139b5592177/v2_2caa345a-71f2-490b-a0e6-8866db6c8ec3.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2906",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 14/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 14/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/27658a8f40eb146ff32b5a1cc0807c23/v2_54943302-7654-4d6f-a117-ce367cf8bd65.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c27b4",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 14/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 14/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/8e3230efd93088a48de05fe409a1059b/v2_f24adb92-9052-47c8-b172-459d79ef1a0c.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28fb",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 13/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 13/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/dea1c5d4741cdce6a5ae7de111f16273/v2_35e67f9d-bf09-4423-869e-5f28768a1b3a.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2cc05f",
-        "text": "Jungle Run - Corrida - Fortaleza - 13/12/2026"
+        "text": "Jungle Run - Corrida - Fortaleza - 13/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/65ff10b179864eb1ac41a3c8b24d622d/v2_4d7658b7-0d9c-41da-b79a-0c76b0bcfeaa.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c27aa",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 13/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 13/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/d8f470a78e1f5d32372d9a952aa2489e/v2_0ca0d77b-1a22-44b2-a405-46789ee2458b.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28f4",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 12/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 12/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/217ec4e4b6d9590fb9d34b7c34f00818/v2_d40d4cee-db85-45b3-bce2-387132b83bc7.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c27a1",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 12/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 12/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/6c790ed0cd56cb132802231981915de6/v2_2983f655-706f-4518-b52a-1c29f5448f68.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28e6",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 11/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 11/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/d913c7e414629fd571c8ebe9f70e21cb/v2_2eeaf21f-02cf-4512-8355-689fca523fcf.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2796",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 11/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 11/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/b15cee1c24748c57014e76f8a2dd85da/v2_750c1553-5a6d-4c49-9aa5-c5176c890b5f.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a5d",
-        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 11/12/2026"
+        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 11/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/4854720c56a8517f059df67f18e34623/v2_8efdf10c-e762-470e-87f4-722faa3233b4.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c278e",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 10/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 10/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/038796bfdc6a053867e491e00d134808/v2_2c9b5450-4818-48c1-a3f8-86cbf19065c9.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a54",
-        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 10/12/2026"
+        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 10/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/858f5785a441fffa5eeeca2aa3f95d99/v2_7154bcc3-bef2-4770-98ea-3b47356b86bd.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c29bf",
-        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 10/12/2026"
+        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 10/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/9a6dbf14817588724d3e46b97dcb1e29/v2_ff21f790-64ab-4dbf-9187-e330975e8a16.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c9966",
-        "text": "Treino Jardins de Monet Corrida Manhã - Eusébio - 10/12/2026"
+        "text": "Treino Jardins de Monet Corrida Manhã - Eusébio - 10/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/df3b33cb22070861a8f6793de92e9517/v2_4fcb58bf-2bf1-43a8-8a57-1879781905b4.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c997b",
-        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 10/12/2026"
+        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 10/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/37d0b07509af1b20a875842150530163/v2_ab3b6077-8af0-4613-9f6a-b93f70c8b042.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28d1",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 09/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 09/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/f068dbab354a82d5077c0c74f9ff95d1/v2_73bb5a57-1d8a-4b0a-9e21-e93e3c2f9397.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2780",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 09/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 09/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/f93e91074e008e67dedb5ed014197b06/v2_59b00c9d-5c15-4d28-9811-958ffbc8fa8e.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28c9",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 08/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 08/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/d3de273facf28842b4d2f119930290fa/v2_adfec089-879a-4bae-b407-44653d50e09c.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c9971",
-        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 08/12/2026"
+        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 08/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/6354eb3dad837fa78673274479e79651/v2_dc70f7d2-6a35-4a59-8c36-55e69b0dbfa5.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a44",
-        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 08/12/2026"
+        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 08/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/f8242e697dc1bbcab3e61dcc05ed1f00/v2_c710cbb2-1fbe-4d58-a9fa-65809f72fc6c.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c29b6",
-        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 08/12/2026"
+        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 08/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/071b9af1c1711e9a4550a8049e959221/v2_baef3715-0482-4c57-8593-c17d8f62680d.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2772",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 08/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 08/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/c3dbbe2a2768d74f0e23d1c3e65f426f/v2_decbcc0f-6360-4720-93a2-0c705e2431a6.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c9959",
-        "text": "Treino Jardins de Monet Corrida Manhã - Eusébio - 08/12/2026"
+        "text": "Treino Jardins de Monet Corrida Manhã - Eusébio - 08/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/93d15fc08c7c88678fc10c579be8b2f6/v2_a4b1be2b-cbf8-4ff5-9b35-46363d7814a3.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28c3",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 07/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 07/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/50f934dbd5d8400afac39560445e144e/v2_d6b59499-bf09-415a-9732-735a87281b33.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a39",
-        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 07/12/2026"
+        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 07/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/93a6ba9b57f102e732d9308f96dee6d0/v2_74bed550-c39a-4e83-9b60-ec8306548b2f.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2767",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 07/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 07/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/81e18330d1311b0df021f412fddc319c/v2_b2fbbe38-bd1a-464e-a5b6-b9c126b0dbb6.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c5c4b",
-        "text": "32ª Corrida UNIFOR - Corrida - Fortaleza - 06/12/2026"
+        "text": "32ª Corrida UNIFOR - Corrida - Fortaleza - 06/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/f716ecb3992f61bce44870ca3f1dbb31/v2_32a3b945-f66f-442d-94d3-a4219af3bb6d.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c275c",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 06/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 06/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/38db7f47343a48d19ef1c4df425cbdcc/v2_c2b1f9be-0bf3-43ea-95cc-983bcb73f564.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28ab",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 05/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 05/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/c36d2231d9ec141c656db3c202bff043/v2_2b304a38-f00a-4e15-adda-6d9900724daf.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c274c",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 05/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 05/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/354fa89d083c357449b97662081a7a4b/v2_128b6dc0-35f2-4648-a6f2-7690ecf88d27.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a2c",
-        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 05/12/2026"
+        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 05/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/3a00f1f063cb2e4045449685482dd4df/v2_19b68f95-7d97-4a92-9b89-f16f66e59c30.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c28a2",
-        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 04/12/2026"
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 04/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/d38c0e63f467a33912536e6a483fb88f/v2_cbc8ccf7-c209-489e-9bd8-9b2db6b20336.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c273f",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 04/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 04/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/4336b96315d0680afef3fd970716aa6c/v2_5b217fb1-5513-46a9-82f6-aaf0c618203c.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a24",
-        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 04/12/2026"
+        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 04/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/9f9362d91bae494ce996158d104a4f26/v2_621a1f2a-5836-468a-bb91-4241cab7c84b.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2735",
-        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 03/12/2026"
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 03/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/552e2cfaf6d11bf53ff93e4b5a2d5862/v2_694eeeae-72fd-4934-99f8-fa8e64df6e74.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c5f40",
-        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 03/12/2026"
+        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 03/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/eb3cdb8cdaf8538da776533c883e2651/v2_3d739157-96b7-4a3d-ba98-4158b211afcf.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c2a1d",
-        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 03/12/2026"
+        "text": "Treino Ibiratemi Corrida Manhã - Fortaleza - 03/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/683df236fe6cb746ac3c24b0ba54dc2a/v2_ef61d082-c42e-4553-818c-47bb27305f6b.jpg"
     },
     {
         "href": "https://fotopix.com.br/album/2c29ab",
