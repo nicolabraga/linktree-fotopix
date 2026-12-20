@@ -1,9 +1,19 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 19/12/2026 08:40
+// Atualizado em: 20/12/2026 07:00
 window.LINKS_DATA = {
-  "updated_at": "19/12/2026 08:40",
+  "updated_at": "20/12/2026 07:00",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2d4e30",
+        "text": "Corrida da Advocacia - Corrida - Fortaleza - 20/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/38339b32f8dbd9ffb5dbb9c200443555/v2_ea425274-cc56-448e-b8b7-2ef15b0448c9.jpg"
+    },
+    {
+        "href": "https://fotopix.com.br/album/2c27e7",
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 20/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/35ff4fff69beddf61e13b6cd20463042/v2_db7a29a1-3ba5-4f24-af30-673976b1f89c.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2cc084",
         "text": "Desafio do Sol Poente 2ª Edição - Corrida - Fortaleza - 19/12/2026",
