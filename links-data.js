@@ -1,9 +1,14 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 22/12/2026 08:00
+// Atualizado em: 22/12/2026 08:20
 window.LINKS_DATA = {
-  "updated_at": "22/12/2026 08:00",
+  "updated_at": "22/12/2026 08:20",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2c2abf",
+        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 22/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/c0361bc09e891b7a6583c7a486d49eb3/v2_6eb86b94-1879-4d95-8c3c-beab4eaa27f0.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2c9c6e",
         "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 22/12/2026",
