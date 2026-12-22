@@ -1,9 +1,19 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 21/12/2026 19:00
+// Atualizado em: 22/12/2026 07:40
 window.LINKS_DATA = {
-  "updated_at": "21/12/2026 19:00",
+  "updated_at": "22/12/2026 07:40",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2c27fc",
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 22/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/fbe35ab33adfc47b0f0ecff82abb42b0/v2_bbec5c78-b5e3-427d-b8b1-2015c1e70ec7.jpg"
+    },
+    {
+        "href": "https://fotopix.com.br/album/2c29df",
+        "text": "Treino Sabiaguaba Ciclismo CE010 - Fortaleza - 22/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/db1ee0e90817c913ad81763dbc763355/v2_5f4aa2e4-4246-4da1-aa59-7d7ddee821bb.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2c2944",
         "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 21/12/2026",
