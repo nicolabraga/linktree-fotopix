@@ -1,9 +1,14 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 24/12/2026 07:40
+// Atualizado em: 24/12/2026 08:00
 window.LINKS_DATA = {
-  "updated_at": "24/12/2026 07:40",
+  "updated_at": "24/12/2026 08:00",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2c280c",
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 24/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/4f8f52d22d505c95395f9a1f58953167/v2_36a6a33c-25fa-4f12-89b2-dec9b83fa526.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2c9c76",
         "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 24/12/2026",
