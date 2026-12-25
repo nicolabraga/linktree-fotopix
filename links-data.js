@@ -1,9 +1,14 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 24/12/2026 08:20
+// Atualizado em: 25/12/2026 18:20
 window.LINKS_DATA = {
-  "updated_at": "24/12/2026 08:20",
+  "updated_at": "25/12/2026 18:20",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2c295e",
+        "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 25/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/b04cd5d54df747e3ddf2a858d3c4a81a/v2_557a14e5-2fa6-4dc6-ad0e-18b57da193e7.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2dc85f",
         "text": "Treino CE040 Ciclismo - Fortaleza - 24/12/2026",
