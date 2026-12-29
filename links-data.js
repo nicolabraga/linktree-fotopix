@@ -1,9 +1,24 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 28/12/2026 19:00
+// Atualizado em: 29/12/2026 07:40
 window.LINKS_DATA = {
-  "updated_at": "28/12/2026 19:00",
+  "updated_at": "29/12/2026 07:40",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2c2af9",
+        "text": "Treino Iguatemi Corrida Manhã - Fortaleza - 29/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/417ea531d0f67b4d36a50c4263b99e0d/v2_a931d96d-64ca-4a3b-a94b-7fb2fa74bfc9.jpg"
+    },
+    {
+        "href": "https://fotopix.com.br/album/2c9c80",
+        "text": "Treino Cidade Alpha Corrida Manhã - Eusébio - 29/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/5f35d09d185bc59ddb07308e9dbd1403/v2_7ef53aa5-d8ea-44ae-ad72-8251bf479608.jpg"
+    },
+    {
+        "href": "https://fotopix.com.br/album/2df615",
+        "text": "Treino CE040 Ciclismo - Fortaleza - 29/12/2026",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/6e0c5515f6f6e8c8d21378ca2c693da9/v2_ccb9b07f-79b5-408b-840f-83690cdb6af2.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2c2975",
         "text": "Treino Beira Mar Corrida Tarde|Noite - Fortaleza - 28/12/2026",
