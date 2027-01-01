@@ -1,9 +1,14 @@
 // Gerado automaticamente por update_links.py
 // Fonte: https://fotopix.com.br/
-// Atualizado em: 31/12/2026 07:00
+// Atualizado em: 01/01/2027 08:20
 window.LINKS_DATA = {
-  "updated_at": "31/12/2026 07:00",
+  "updated_at": "01/01/2027 08:20",
   "links": [
+    {
+        "href": "https://fotopix.com.br/album/2de5ce",
+        "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 01/01/2027",
+        "img": "https://d2hk32cswy6zx7.cloudfront.net/b3e43bd2f45c29b17c0dfcc99fd1d1be/v2_6540be09-aeff-4268-8e90-0f565eb28fb4.jpg"
+    },
     {
         "href": "https://fotopix.com.br/album/2c2870",
         "text": "Treino Beira Mar Corrida Manhã - Fortaleza - 31/12/2026",
